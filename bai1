@@ -1,0 +1,26 @@
+void main() {
+  //1
+  String tenDuAn = "Quan ly noi that";
+  int soLuong = 100;
+  bool conHang = true;
+
+  //2
+  List<String> danhMuc = ["Ban", "Ghe", "Tu"];
+
+  //3va4
+  var listProducts = [
+    {'id': 1, 'name': 'Ban hoc sinh'},
+    {'id': 2, 'name': 'Ghe van phong'},
+    {'id': 3, 'name': 'Tu tai lieu'}
+  ];
+
+  print("--- Cau 1 & 2 ---");
+  print("Du an: $tenDuAn");
+  print("So luong: $soLuong");
+  print("DanhMuc: $danhMuc");
+
+  print("\n--- Cau 3 & 4 (Row hien thi qua Print) ---");
+  for (var item in listProducts) {
+    print("ID: ${item['id']} | Ten: ${item['name']}");
+  }
+}
